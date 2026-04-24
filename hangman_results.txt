@@ -1,0 +1,2 @@
+[2026-04-24 14:00:37] Kết quả: Thắng, Thời gian: 28.15 giây, Lượt sai còn lại: 4
+[2026-04-24 14:14:07] Kết quả: Thua, Thời gian: 39.00 giây, Lượt sai còn lại: 0
